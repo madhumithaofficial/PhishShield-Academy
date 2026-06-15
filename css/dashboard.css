@@ -1,0 +1,459 @@
+/**
+ * PhishShield Academy - Dashboard Styles
+ * Analytics, progress tracking, and gamification UI
+ */
+
+/* ============================================
+   Dashboard Layout
+   ============================================ */
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 1.5rem;
+}
+
+.dashboard-col-4 {
+  grid-column: span 4;
+}
+
+.dashboard-col-6 {
+  grid-column: span 6;
+}
+
+.dashboard-col-8 {
+  grid-column: span 8;
+}
+
+.dashboard-col-12 {
+  grid-column: span 12;
+}
+
+@media (max-width: 992px) {
+  .dashboard-col-4,
+  .dashboard-col-6,
+  .dashboard-col-8 {
+    grid-column: span 12;
+  }
+}
+
+/* ============================================
+   Stat Cards
+   ============================================ */
+.stat-card {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.25rem;
+}
+
+.stat-card-icon {
+  width: 56px;
+  height: 56px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  flex-shrink: 0;
+}
+
+.stat-card-icon.green {
+  background: rgba(0, 255, 136, 0.15);
+  color: var(--neon-green);
+}
+
+.stat-card-icon.cyan {
+  background: rgba(0, 212, 255, 0.15);
+  color: var(--accent-cyan);
+}
+
+.stat-card-icon.yellow {
+  background: rgba(255, 217, 61, 0.15);
+  color: var(--accent-yellow);
+}
+
+.stat-card-icon.red {
+  background: rgba(255, 71, 87, 0.15);
+  color: var(--accent-red);
+}
+
+.stat-card-content h3 {
+  font-size: 1.75rem;
+  font-weight: 800;
+  margin-bottom: 0.15rem;
+  line-height: 1;
+}
+
+.stat-card-content p {
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  margin: 0;
+}
+
+.stat-card-trend {
+  font-size: 0.8rem;
+  margin-top: 0.25rem;
+}
+
+.stat-card-trend.up {
+  color: var(--neon-green);
+}
+
+.stat-card-trend.down {
+  color: var(--accent-red);
+}
+
+/* ============================================
+   Progress Ring
+   ============================================ */
+.progress-ring-container {
+  position: relative;
+  width: 120px;
+  height: 120px;
+  margin: 0 auto;
+}
+
+.progress-ring-container svg {
+  transform: rotate(-90deg);
+}
+
+.progress-ring-bg {
+  fill: none;
+  stroke: rgba(255, 255, 255, 0.1);
+  stroke-width: 8;
+}
+
+.progress-ring-fill {
+  fill: none;
+  stroke: var(--neon-green);
+  stroke-width: 8;
+  stroke-linecap: round;
+  transition: stroke-dashoffset 1s ease;
+}
+
+.progress-ring-text {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.progress-ring-text .value {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: var(--neon-green);
+}
+
+.progress-ring-text .label {
+  font-size: 0.7rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+}
+
+/* ============================================
+   Chart Containers
+   ============================================ */
+.chart-container {
+  position: relative;
+  height: 280px;
+  padding: 1rem 0;
+}
+
+.chart-container.small {
+  height: 200px;
+}
+
+.chart-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.chart-header h4 {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.chart-legend {
+  display: flex;
+  gap: 1rem;
+  font-size: 0.8rem;
+}
+
+.chart-legend-item {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  color: var(--text-muted);
+}
+
+.chart-legend-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+/* ============================================
+   Module Progress List
+   ============================================ */
+.module-progress-list {
+  list-style: none;
+}
+
+.module-progress-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid var(--border-glass);
+}
+
+.module-progress-item:last-child {
+  border-bottom: none;
+}
+
+.module-progress-icon {
+  font-size: 1.5rem;
+  width: 40px;
+  text-align: center;
+}
+
+.module-progress-info {
+  flex: 1;
+}
+
+.module-progress-info h5 {
+  font-size: 0.95rem;
+  margin-bottom: 0.35rem;
+}
+
+.module-progress-info .progress {
+  height: 6px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 3px;
+}
+
+.module-progress-info .progress-bar {
+  background: linear-gradient(90deg, var(--neon-green), var(--accent-cyan));
+  border-radius: 3px;
+}
+
+.module-progress-percent {
+  font-weight: 700;
+  color: var(--neon-green);
+  font-size: 0.9rem;
+  min-width: 45px;
+  text-align: right;
+}
+
+/* ============================================
+   XP & Level Section
+   ============================================ */
+.xp-section {
+  text-align: center;
+  padding: 1.5rem;
+}
+
+.xp-level-display {
+  font-size: 3rem;
+  font-weight: 900;
+  color: var(--neon-green);
+  text-shadow: 0 0 30px var(--neon-green-glow);
+  margin-bottom: 0.5rem;
+}
+
+.xp-bar-container {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  height: 12px;
+  overflow: hidden;
+  margin: 1rem 0;
+}
+
+.xp-bar {
+  height: 100%;
+  background: linear-gradient(90deg, var(--neon-green), var(--accent-cyan));
+  border-radius: 10px;
+  transition: width 0.8s ease;
+}
+
+.xp-text {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+/* ============================================
+   Awareness Score Gauge
+   ============================================ */
+.awareness-gauge {
+  text-align: center;
+  padding: 2rem 1rem;
+}
+
+.awareness-score {
+  font-size: 4rem;
+  font-weight: 900;
+  background: linear-gradient(135deg, var(--neon-green), var(--accent-cyan));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  line-height: 1;
+}
+
+.awareness-label {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  margin-top: 0.5rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.awareness-grade {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.35rem 1.25rem;
+  border-radius: 20px;
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+.awareness-grade.excellent {
+  background: rgba(0, 255, 136, 0.15);
+  color: var(--neon-green);
+  border: 1px solid var(--neon-green);
+}
+
+.awareness-grade.good {
+  background: rgba(0, 212, 255, 0.15);
+  color: var(--accent-cyan);
+  border: 1px solid var(--accent-cyan);
+}
+
+.awareness-grade.fair {
+  background: rgba(255, 217, 61, 0.15);
+  color: var(--accent-yellow);
+  border: 1px solid var(--accent-yellow);
+}
+
+.awareness-grade.poor {
+  background: rgba(255, 71, 87, 0.15);
+  color: var(--accent-red);
+  border: 1px solid var(--accent-red);
+}
+
+/* ============================================
+   Activity Timeline
+   ============================================ */
+.activity-timeline {
+  list-style: none;
+  position: relative;
+  padding-left: 1.5rem;
+}
+
+.activity-timeline::before {
+  content: '';
+  position: absolute;
+  left: 6px;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: var(--border-glass);
+}
+
+.activity-item {
+  position: relative;
+  padding-bottom: 1.25rem;
+  padding-left: 1rem;
+}
+
+.activity-item::before {
+  content: '';
+  position: absolute;
+  left: -1.15rem;
+  top: 6px;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--neon-green);
+  border: 2px solid var(--bg-primary);
+}
+
+.activity-item .activity-time {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+.activity-item .activity-text {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+/* ============================================
+   Quick Actions
+   ============================================ */
+.quick-actions {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.75rem;
+}
+
+.quick-action-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 1rem;
+  background: rgba(0, 255, 136, 0.05);
+  border: 1px solid var(--border-glass);
+  border-radius: var(--radius);
+  color: var(--text-primary);
+  text-decoration: none;
+  transition: all var(--transition);
+}
+
+.quick-action-btn:hover {
+  background: rgba(0, 255, 136, 0.1);
+  border-color: var(--neon-green);
+  color: var(--neon-green);
+  transform: translateY(-2px);
+}
+
+.quick-action-btn .icon {
+  font-size: 1.5rem;
+}
+
+.quick-action-btn .label {
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+/* ============================================
+   Analytics Summary Row
+   ============================================ */
+.analytics-summary {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 1rem 0;
+}
+
+.analytics-metric {
+  text-align: center;
+  min-width: 100px;
+}
+
+.analytics-metric .metric-value {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: var(--neon-green);
+}
+
+.analytics-metric .metric-label {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+}

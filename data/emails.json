@@ -1,0 +1,245 @@
+{
+  "emails": [
+    {
+      "id": 1,
+      "from": "security@paypaI-support.com",
+      "to": "you@company.com",
+      "subject": "URGENT: Your PayPal account has been suspended!",
+      "date": "Today, 9:42 AM",
+      "body": "Dear Valued Customer,<br><br>We have detected <span class=\"suspicious-element\" data-id=\"urgency\">unusual activity on your account</span>. Your account will be <span class=\"suspicious-element\" data-id=\"threat\">permanently suspended within 24 hours</span> unless you verify your identity immediately.<br><br><a href=\"#\" class=\"suspicious-element\" data-id=\"link\">Click here to verify your account</a><br><br>Please note: Failure to verify will result in permanent account closure.<br><br><span class=\"suspicious-element\" data-id=\"greeting\">Dear Valued Customer</span> (we never use your name),<br>PayPal Security Team<br><br><span class=\"suspicious-element\" data-id=\"sender\">security@paypaI-support.com</span>",
+      "suspicious": ["urgency", "threat", "link", "greeting", "sender"],
+      "explanations": {
+        "urgency": "Urgency tactics pressure you to act without thinking or verifying.",
+        "threat": "Threatening permanent account suspension is a classic phishing scare tactic.",
+        "link": "Never click verification links in unexpected emails — go to paypal.com directly.",
+        "greeting": "Generic greetings like 'Dear Valued Customer' instead of your name are red flags.",
+        "sender": "The sender uses 'paypaI' with a capital I instead of lowercase L — a homograph attack."
+      },
+      "redFlags": ["Fake sender domain with homograph character", "Urgent threat of account suspension", "Generic greeting", "Suspicious verification link"]
+    },
+    {
+      "id": 2,
+      "from": "noreply@microsoft-security.com",
+      "to": "you@company.com",
+      "subject": "Action Required: Unusual sign-in detected",
+      "date": "Yesterday, 3:15 PM",
+      "body": "Microsoft Account Team<br><br>We noticed a <span class=\"suspicious-element\" data-id=\"signin\">sign-in attempt from Russia</span> on your account. If this wasn't you, please <span class=\"suspicious-element\" data-id=\"secure\">secure your account immediately</span>.<br><br><a href=\"#\" class=\"suspicious-element\" data-id=\"mslink\">https://microsoft-verify-account.net/login</a><br><br><span class=\"suspicious-element\" data-id=\"grammar\">This is an automatically message</span>. Please do not reply.<br><br>Microsoft Corporation",
+      "suspicious": ["signin", "secure", "mslink", "grammar"],
+      "explanations": {
+        "signin": "Fake sign-in alerts from unfamiliar locations create panic to make you click without verifying.",
+        "secure": "Pressure to act 'immediately' is a social engineering tactic.",
+        "mslink": "The URL 'microsoft-verify-account.net' is NOT an official Microsoft domain.",
+        "grammar": "Poor grammar ('automatically message') indicates a non-professional or fraudulent source."
+      },
+      "redFlags": ["Unofficial Microsoft domain in link", "Fake foreign sign-in alert", "Grammatical errors", "Pressure for immediate action"]
+    },
+    {
+      "id": 3,
+      "from": "orders@amazon-delivery-alert.com",
+      "to": "you@company.com",
+      "subject": "Your Amazon order could not be delivered",
+      "date": "Today, 11:03 AM",
+      "body": "Hello Customer,<br><br>We attempted to deliver your <span class=\"suspicious-element\" data-id=\"order\">order #AMZ-8472910 ($489.99)</span> but the address was incorrect. To avoid <span class=\"suspicious-element\" data-id=\"cancel\">automatic cancellation in 48 hours</span>, please update your delivery details.<br><br><a href=\"#\" class=\"suspicious-element\" data-id=\"amzlink\">Update Delivery Information</a><br><br>You did not place this order? <span class=\"suspicious-element\" data-id=\"dispute\">Click here to dispute</span> and enter your payment details for a refund.<br><br>Amazon Customer Service",
+      "suspicious": ["order", "cancel", "amzlink", "dispute"],
+      "explanations": {
+        "order": "Fake order notifications for expensive items you never purchased create urgency.",
+        "cancel": "Artificial deadlines pressure quick action without verification.",
+        "amzlink": "The link does not go to amazon.com — always check the actual URL destination.",
+        "dispute": "Asking for payment details to 'dispute' a charge is a credential harvesting tactic."
+      },
+      "redFlags": ["Unexpected expensive order", "Fake Amazon sender domain", "Requests payment info to dispute", "Artificial cancellation deadline"]
+    },
+    {
+      "id": 4,
+      "from": "alerts@chase-secure-banking.com",
+      "to": "you@company.com",
+      "subject": "Security Alert: Suspicious transaction blocked",
+      "date": "Today, 7:22 AM",
+      "body": "Dear Account Holder,<br><br>We blocked a <span class=\"suspicious-element\" data-id=\"transaction\">$2,847.50 wire transfer</span> to an unknown recipient. To confirm this was unauthorized, please <span class=\"suspicious-element\" data-id=\"verify\">verify your identity within 2 hours</span>.<br><br><a href=\"#\" class=\"suspicious-element\" data-id=\"banklink\">https://chase-secure-banking.com/verify</a><br><br><span class=\"suspicious-element\" data-id=\"ssn\">Enter your Social Security Number and account PIN</span> to restore full access.<br><br>Chase Fraud Department",
+      "suspicious": ["transaction", "verify", "banklink", "ssn"],
+      "explanations": {
+        "transaction": "Fake large transactions create fear and urgency to bypass rational thinking.",
+        "verify": "Banks do not impose arbitrary 2-hour deadlines via email for identity verification.",
+        "banklink": "chase-secure-banking.com is not chase.com — always verify the root domain.",
+        "ssn": "Banks never ask for SSN and PIN together via email links."
+      },
+      "redFlags": ["Fake Chase domain", "Requests SSN and PIN via email", "Artificial 2-hour deadline", "Fabricated wire transfer alert"]
+    },
+    {
+      "id": 5,
+      "from": "refunds@irs-gov-notice.org",
+      "to": "you@company.com",
+      "subject": "IRS Tax Refund Pending — Action Required",
+      "date": "March 15, 2026",
+      "body": "Internal Revenue Service<br><br>Our records show you are eligible for a <span class=\"suspicious-element\" data-id=\"refund\">$3,247.00 tax refund</span>. To receive your refund via direct deposit, you must <span class=\"suspicious-element\" data-id=\"deadline\">submit your information before March 20, 2026</span>.<br><br><a href=\"#\" class=\"suspicious-element\" data-id=\"irslink\">Claim Your Refund Now</a><br><br><span class=\"suspicious-element\" data-id=\"fee\">A small processing fee of $49.99 is required</span> to expedite your refund.<br><br>IRS Electronic Refund Processing",
+      "suspicious": ["refund", "deadline", "irslink", "fee"],
+      "explanations": {
+        "refund": "Unexpected refund notifications are a common IRS impersonation tactic.",
+        "deadline": "The IRS does not send refund deadlines via email with urgent action required.",
+        "irslink": "irs-gov-notice.org is not irs.gov — government agencies use .gov domains.",
+        "fee": "The IRS never charges fees to process tax refunds."
+      },
+      "redFlags": ["Non-.gov sender domain", "IRS never emails refund links", "Processing fee request", "Unsolicited refund notification"]
+    },
+    {
+      "id": 6,
+      "from": "billing@netflix-account-verify.net",
+      "to": "you@company.com",
+      "subject": "Your Netflix membership has been suspended",
+      "date": "Today, 6:45 PM",
+      "body": "Hi there,<br><br>We were unable to process your <span class=\"suspicious-element\" data-id=\"payment\">last payment of $15.49</span>. Your account has been <span class=\"suspicious-element\" data-id=\"suspended\">temporarily suspended</span>.<br><br><a href=\"#\" class=\"suspicious-element\" data-id=\"nfllink\">Update Payment Method</a><br><br><span class=\"suspicious-element\" data-id=\"card\">Please re-enter your credit card number, expiration date, and CVV</span> to restore access.<br><br>Netflix Billing Team",
+      "suspicious": ["payment", "suspended", "nfllink", "card"],
+      "explanations": {
+        "payment": "Fake payment failure notices trick users into entering card details.",
+        "suspended": "Account suspension threats create urgency to act without checking Netflix directly.",
+        "nfllink": "netflix-account-verify.net is not netflix.com.",
+        "card": "Legitimate services do not ask you to re-enter full card details via email links."
+      },
+      "redFlags": ["Fake Netflix domain", "Full credit card request via link", "Unsolicited suspension notice", "Generic greeting"]
+    },
+    {
+      "id": 7,
+      "from": "noreply@apple-id-locked.com",
+      "to": "you@company.com",
+      "subject": "Your Apple ID has been locked for security reasons",
+      "date": "Today, 2:18 PM",
+      "body": "Apple Inc.<br><br>Your Apple ID was <span class=\"suspicious-element\" data-id=\"locked\">locked due to suspicious activity</span> detected from an iPhone in China. To prevent <span class=\"suspicious-element\" data-id=\"delete\">permanent deletion of your data</span>, verify within 12 hours.<br><br><a href=\"#\" class=\"suspicious-element\" data-id=\"applelink\">Verify Apple ID</a><br><br><span class=\"suspicious-element\" data-id=\"credentials\">Confirm your Apple ID password and recovery key</span> on the secure page.<br><br>Apple Support",
+      "suspicious": ["locked", "delete", "applelink", "credentials"],
+      "explanations": {
+        "locked": "Fake account lock notifications are designed to panic Apple users into clicking.",
+        "delete": "Threatening permanent data deletion is an extreme pressure tactic.",
+        "applelink": "apple-id-locked.com is not apple.com or icloud.com.",
+        "credentials": "Apple never asks for passwords and recovery keys via email links."
+      },
+      "redFlags": ["Fake Apple domain", "Threat of data deletion", "Password and recovery key request", "Fabricated foreign login alert"]
+    },
+    {
+      "id": 8,
+      "from": "security@linkedln-verify.com",
+      "to": "you@company.com",
+      "subject": "Unusual login activity on your LinkedIn account",
+      "date": "Yesterday, 8:30 AM",
+      "body": "LinkedIn Security<br><br>We detected a <span class=\"suspicious-element\" data-id=\"login\">login from Lagos, Nigeria</span> using a device you don't recognize. If this wasn't you, <span class=\"suspicious-element\" data-id=\"action\">secure your account now</span>.<br><br><a href=\"#\" class=\"suspicious-element\" data-id=\"lilink\">https://linkedln-verify.com/auth</a><br><br><span class=\"suspicious-element\" data-id=\"typo\">linkedln-verify.com</span> — note the spelling.<br><br>LinkedIn Trust & Safety",
+      "suspicious": ["login", "action", "lilink", "typo"],
+      "explanations": {
+        "login": "Fake login alerts from distant locations are a common LinkedIn phishing tactic.",
+        "action": "Urgent calls to 'secure your account now' bypass normal verification steps.",
+        "lilink": "The URL uses 'linkedln' (lowercase L + n) instead of 'linkedin' — typosquatting.",
+        "typo": "The domain misspells LinkedIn as 'linkedln' — a subtle character substitution."
+      },
+      "redFlags": ["Typosquatted LinkedIn domain", "Fake foreign login alert", "Urgent security action required", "Non-linkedin.com URL"]
+    },
+    {
+      "id": 9,
+      "from": "tracking@dhl-express-delivery.co",
+      "to": "you@company.com",
+      "subject": "DHL Shipment #DHL-9284710 — Delivery Failed",
+      "date": "Today, 10:55 AM",
+      "body": "DHL Express<br><br>Your package <span class=\"suspicious-element\" data-id=\"package\">(2.3 kg, declared value $1,200)</span> could not be delivered. A <span class=\"suspicious-element\" data-id=\"customs\">customs fee of $3.95</span> must be paid to release your shipment.<br><br><a href=\"#\" class=\"suspicious-element\" data-id=\"dhlattach\">Download Shipping Invoice.pdf.exe</a><br><br>Or pay online: <span class=\"suspicious-element\" data-id=\"dhllink\">www.dhl-express-delivery.co/pay</span><br><br>DHL International",
+      "suspicious": ["package", "customs", "dhlattach", "dhllink"],
+      "explanations": {
+        "package": "Unexpected high-value package notifications you did not order are phishing bait.",
+        "customs": "Tiny customs fees are used to get victims to enter payment information.",
+        "dhlattach": "A .exe file disguised as a PDF is malware — never open executable attachments.",
+        "dhllink": "dhl-express-delivery.co is not dhl.com."
+      },
+      "redFlags": ["Malicious .exe attachment disguised as PDF", "Fake DHL domain", "Unexpected package notification", "Small customs fee trap"]
+    },
+    {
+      "id": 10,
+      "from": "hr@yourcompany-benefits-update.com",
+      "to": "you@company.com",
+      "subject": "ACTION REQUIRED: Update your benefits enrollment by Friday",
+      "date": "Today, 8:00 AM",
+      "body": "Human Resources Department<br><br>All employees must <span class=\"suspicious-element\" data-id=\"enroll\">complete the 2026 benefits enrollment</span> by end of day Friday or lose coverage. This is <span class=\"suspicious-element\" data-id=\"mandatory\">mandatory for all staff</span>.<br><br><a href=\"#\" class=\"suspicious-element\" data-id=\"hrlink\">Complete Enrollment Form</a><br><br><span class=\"suspicious-element\" data-id=\"personal\">Provide your SSN, date of birth, and bank account for direct deposit</span>.<br><br>HR Benefits Team",
+      "suspicious": ["enroll", "mandatory", "hrlink", "personal"],
+      "explanations": {
+        "enroll": "Fake HR enrollment emails exploit employees' fear of losing benefits.",
+        "mandatory": "Extreme urgency about benefits is a tactic to prevent verification with real HR.",
+        "hrlink": "yourcompany-benefits-update.com is not your company's actual domain.",
+        "personal": "HR would use internal portals, not external links, for sensitive personal data."
+      },
+      "redFlags": ["External HR domain", "Threat of losing benefits", "SSN and bank details via email link", "Extreme deadline pressure"]
+    },
+    {
+      "id": 11,
+      "from": "ceo.smith@company-external-mail.com",
+      "to": "you@company.com",
+      "subject": "Urgent — Confidential Wire Transfer Needed Today",
+      "date": "Today, 9:15 PM",
+      "body": "I need you to handle something <span class=\"suspicious-element\" data-id=\"urgent\">urgently and confidentially</span>. We are acquiring a company and I need you to wire <span class=\"suspicious-element\" data-id=\"amount\">$75,000 to this account immediately</span>.<br><br><span class=\"suspicious-element\" data-id=\"secrecy\">Do not discuss this with anyone — including finance or my assistant</span>. I am in meetings all evening.<br><br>Wire details: <span class=\"suspicious-element\" data-id=\"account\">Account #8847291056, Routing #021000021, Bank of Commerce</span><br><br>Sent from my iPhone<br>John Smith, CEO",
+      "suspicious": ["urgent", "amount", "secrecy", "account"],
+      "explanations": {
+        "urgent": "Late-night urgent requests from executives are a hallmark of CEO fraud (BEC).",
+        "amount": "Large wire transfer requests via email alone should always be verified in person.",
+        "secrecy": "Demands for secrecy prevent you from verifying with colleagues — a major red flag.",
+        "account": "Wire details to unknown accounts must be confirmed through a separate trusted channel."
+      },
+      "redFlags": ["CEO impersonation", "Demand for secrecy", "Large wire transfer via email", "External sender domain"]
+    },
+    {
+      "id": 12,
+      "from": "support@coinbase-wallet-secure.io",
+      "to": "you@company.com",
+      "subject": "Security Alert: Unauthorized access to your crypto wallet",
+      "date": "Today, 1:33 AM",
+      "body": "Coinbase Security<br><br>We detected <span class=\"suspicious-element\" data-id=\"access\">unauthorized access</span> to your wallet containing <span class=\"suspicious-element\" data-id=\"balance\">4.7 BTC ($312,000)</span>. Immediate action is required.<br><br><a href=\"#\" class=\"suspicious-element\" data-id=\"cryptolink\">Secure Your Wallet Now</a><br><br><span class=\"suspicious-element\" data-id=\"seed\">Enter your 12-word recovery seed phrase</span> to migrate funds to a safe wallet.<br><br>Coinbase Security Team",
+      "suspicious": ["access", "balance", "cryptolink", "seed"],
+      "explanations": {
+        "access": "Fake unauthorized access alerts create panic, especially with cryptocurrency.",
+        "balance": "Inflated balance figures make victims act quickly to 'protect' their assets.",
+        "cryptolink": "coinbase-wallet-secure.io is not coinbase.com.",
+        "seed": "NEVER share your recovery seed phrase — anyone with it owns your crypto permanently."
+      },
+      "redFlags": ["Seed phrase request", "Fake Coinbase domain", "Inflated balance scare tactic", "Sent at unusual hour"]
+    },
+    {
+      "id": 13,
+      "from": "refund@tax-return-express.gov-refund.com",
+      "to": "you@company.com",
+      "subject": "Your 2025 Tax Refund of $1,847 is Ready",
+      "date": "April 2, 2026",
+      "body": "Tax Refund Processing Center<br><br>Congratulations! You are approved for a <span class=\"suspicious-element\" data-id=\"approved\">tax refund of $1,847.00</span>. To receive your refund, <span class=\"suspicious-element\" data-id=\"confirm\">confirm your banking details within 5 days</span>.<br><br><a href=\"#\" class=\"suspicious-element\" data-id=\"taxlink\">Submit Refund Claim</a><br><br><span class=\"suspicious-element\" data-id=\"attachment\">Open the attached Refund_Form.html</span> to complete your claim.<br><br>Department of Treasury",
+      "suspicious": ["approved", "confirm", "taxlink", "attachment"],
+      "explanations": {
+        "approved": "Unsolicited tax refund approvals are almost always scams.",
+        "confirm": "The IRS and tax agencies do not email requests for banking details.",
+        "taxlink": "gov-refund.com is not a legitimate government domain — real agencies use .gov.",
+        "attachment": "HTML attachments can contain phishing forms or malware."
+      },
+      "redFlags": ["Fake government domain", "Banking details via email", "HTML attachment", "Unsolicited refund approval"]
+    },
+    {
+      "id": 14,
+      "from": "security@account-password-reset.net",
+      "to": "you@company.com",
+      "subject": "Password Reset Request — Was this you?",
+      "date": "Today, 4:50 PM",
+      "body": "Account Security<br><br>We received a <span class=\"suspicious-element\" data-id=\"reset\">password reset request</span> for your account. If you did not request this, your account may be <span class=\"suspicious-element\" data-id=\"compromised\">compromised</span>.<br><br><a href=\"#\" class=\"suspicious-element\" data-id=\"resetlink\">Cancel Reset & Secure Account</a><br><br><span class=\"suspicious-element\" data-id=\"current\">Enter your current password to cancel the unauthorized reset</span>.<br><br>IT Security Team",
+      "suspicious": ["reset", "compromised", "resetlink", "current"],
+      "explanations": {
+        "reset": "Fake password reset notifications trick you into 'canceling' by entering your password.",
+        "compromised": "Claiming your account is compromised creates fear-based urgency.",
+        "resetlink": "account-password-reset.net is a generic phishing domain, not your real service.",
+        "current": "No legitimate service asks for your current password via an email link to 'cancel' a reset."
+      },
+      "redFlags": ["Requests current password via link", "Generic phishing domain", "Fear of account compromise", "Unsolicited reset notification"]
+    },
+    {
+      "id": 15,
+      "from": "accounts@global-invoice-services.com",
+      "to": "you@company.com",
+      "subject": "Invoice #INV-2026-8847 — Payment Overdue",
+      "date": "Today, 3:40 PM",
+      "body": "Accounts Receivable<br><br>Please find attached <span class=\"suspicious-element\" data-id=\"invoice\">Invoice #INV-2026-8847 for $12,450.00</span>. Payment was due <span class=\"suspicious-element\" data-id=\"overdue\">15 days ago</span> and late fees are accruing.<br><br><a href=\"#\" class=\"suspicious-element\" data-id=\"invlink\">View Invoice & Pay Now</a><br><br><span class=\"suspicious-element\" data-id=\"vendor\">From: TechSupply Global Ltd — a vendor you have never worked with</span>.<br><br>Accounts Department",
+      "suspicious": ["invoice", "overdue", "invlink", "vendor"],
+      "explanations": {
+        "invoice": "Unexpected invoices for large amounts target accounts payable departments.",
+        "overdue": "Overdue payment threats pressure quick payment without verification.",
+        "invlink": "global-invoice-services.com is not a known vendor or payment processor.",
+        "vendor": "Invoice fraud often uses unfamiliar vendor names hoping payment is processed without checks."
+      },
+      "redFlags": ["Unknown vendor", "Large unexpected invoice", "Overdue payment pressure", "External payment link"]
+    }
+  ]
+}

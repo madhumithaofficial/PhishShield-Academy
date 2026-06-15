@@ -1,0 +1,224 @@
+{
+  "modules": [
+    {
+      "id": "intro",
+      "title": "Introduction to Phishing",
+      "icon": "🎣",
+      "description": "Understand phishing fundamentals and attack landscape",
+      "sections": [
+        {
+          "id": "intro-s1",
+          "title": "What is Phishing?",
+          "illustration": "module-phishing.svg",
+          "content": "<p>Phishing is a cyber attack where attackers impersonate trusted entities to trick victims into revealing sensitive information — passwords, credit card numbers, or personal data.</p><p>The term comes from 'fishing' — attackers cast a wide net hoping someone bites.</p>"
+        },
+        {
+          "id": "intro-s2",
+          "title": "History and Evolution",
+          "illustration": "module-timeline.svg",
+          "content": "<p>Phishing began in the 1990s with AOL account theft. Today it has evolved into sophisticated spear phishing, whaling, and AI-generated attacks targeting organizations worldwide.</p><ul><li>1990s — AOL password phishing</li><li>2000s — Banking trojans via email</li><li>2010s — Targeted spear phishing</li><li>2020s — AI-powered deepfake phishing</li></ul>"
+        },
+        {
+          "id": "intro-s3",
+          "title": "Types of Phishing Attacks",
+          "illustration": "module-types.svg",
+          "content": "<div class='row g-2'><div class='col-md-6'><strong>Email Phishing</strong> — Mass fraudulent emails</div><div class='col-md-6'><strong>Spear Phishing</strong> — Targeted individuals</div><div class='col-md-6'><strong>Whaling</strong> — Executive targeting</div><div class='col-md-6'><strong>Smishing</strong> — SMS/text attacks</div><div class='col-md-6'><strong>Vishing</strong> — Voice/phone scams</div><div class='col-md-6'><strong>Quishing</strong> — Malicious QR codes</div></div>"
+        },
+        {
+          "id": "intro-s4",
+          "title": "Why Phishing Works",
+          "illustration": "module-psychology.svg",
+          "content": "<p>Attackers exploit human psychology:</p><ul><li><strong>Urgency</strong> — 'Act now or lose access!'</li><li><strong>Authority</strong> — Impersonating bosses or banks</li><li><strong>Fear</strong> — Threatening legal action or account closure</li><li><strong>Curiosity</strong> — 'You have a package waiting'</li><li><strong>Greed</strong> — Fake prizes and refunds</li></ul><p>91% of cyber attacks begin with a phishing email.</p>"
+        },
+        {
+          "id": "intro-s5",
+          "title": "Real-World Impact",
+          "illustration": "module-impact.svg",
+          "content": "<p>Phishing causes billions in losses annually:</p><ul><li>Average data breach cost: $4.45 million</li><li>82% of breaches involve human error</li><li>A new phishing site created every 20 seconds</li><li>CEO fraud (BEC) costs $1.8B+ per year</li></ul><p class='text-neon'><strong>Your awareness is the first line of defense.</strong></p>"
+        },
+        {
+          "id": "intro-s6",
+          "title": "Module Summary",
+          "illustration": "module-summary.svg",
+          "content": "<p><strong>Key Takeaways:</strong></p><ol><li>Phishing targets humans, not just technology</li><li>Attacks come via email, phone, SMS, and web</li><li>Urgency and impersonation are common tactics</li><li>Awareness training significantly reduces risk</li></ol><p>Complete this module and proceed to Email Phishing Detection.</p>"
+        }
+      ]
+    },
+    {
+      "id": "email",
+      "title": "Email Phishing Detection",
+      "icon": "📧",
+      "description": "Identify suspicious emails and red flags",
+      "sections": [
+        {
+          "id": "email-s1",
+          "title": "Anatomy of a Phishing Email",
+          "illustration": "module-email-anatomy.svg",
+          "content": "<p>Every email has inspectable components:</p><ul><li><strong>From/Reply-To</strong> — Sender identity (easily spoofed display name)</li><li><strong>Subject Line</strong> — Often uses urgency or fear</li><li><strong>Body Content</strong> — Links, attachments, requests</li><li><strong>Headers</strong> — Technical routing information</li></ul>"
+        },
+        {
+          "id": "email-s2",
+          "title": "Sender Address Red Flags",
+          "illustration": "module-sender.svg",
+          "content": "<p>Always verify the actual email address, not just the display name:</p><ul><li>Misspelled domains: <code>micros0ft.com</code></li><li>Extra characters: <code>amazon-security.com</code></li><li>Homographs: <code>paypaI.com</code> (capital I vs lowercase l)</li><li>Free email for 'official' business: <code>ceo@gmail.com</code></li></ul>"
+        },
+        {
+          "id": "email-s3",
+          "title": "Suspicious Links and Attachments",
+          "illustration": "module-links.svg",
+          "content": "<p><strong>Links:</strong> Hover to preview URL. Watch for shortened links (bit.ly), mismatched domains, and HTTP on login pages.</p><p><strong>Attachments:</strong> Dangerous extensions include .exe, .scr, .bat, .js. Even PDFs and Office docs can contain macros. <code>Invoice.pdf.exe</code> is an executable, not a PDF.</p>"
+        },
+        {
+          "id": "email-s4",
+          "title": "Urgency and Social Engineering Tactics",
+          "illustration": "module-urgency.svg",
+          "content": "<p>Common pressure tactics in phishing emails:</p><ul><li>'Your account will be closed in 24 hours'</li><li>'Unusual sign-in from Russia — act now'</li><li>'Wire transfer needed immediately'</li><li>'You've won a prize — claim before midnight'</li></ul><p>Legitimate organizations give you time to verify through official channels.</p>"
+        },
+        {
+          "id": "email-s5",
+          "title": "Email Header Analysis",
+          "illustration": "module-headers.svg",
+          "content": "<p>Advanced detection examines email headers:</p><ul><li><strong>SPF/DKIM/DMARC</strong> — Authentication results</li><li><strong>Return-Path</strong> — Bounce address (may differ from From)</li><li><strong>Received</strong> — Server routing chain</li></ul><p>When in doubt, contact your IT security team to analyze suspicious emails.</p>"
+        },
+        {
+          "id": "email-s6",
+          "title": "Reporting and Response",
+          "illustration": "module-report.svg",
+          "content": "<p><strong>If you receive a suspicious email:</strong></p><ol><li>Do NOT click links or open attachments</li><li>Report to IT/security using the phishing report button</li><li>Delete the email after reporting</li><li>If you clicked a link, change passwords immediately and notify IT</li></ol>"
+        }
+      ]
+    },
+    {
+      "id": "website",
+      "title": "Fake Website Detection",
+      "icon": "🌐",
+      "description": "Analyze URLs and detect spoofed domains",
+      "sections": [
+        {
+          "id": "web-s1",
+          "title": "How Fake Websites Work",
+          "illustration": "module-fake-site.svg",
+          "content": "<p>Attackers clone legitimate websites to steal credentials. These clones may look identical but route data to criminal servers. They are distributed via phishing emails, ads, and search engine poisoning.</p>"
+        },
+        {
+          "id": "web-s2",
+          "title": "URL Analysis Techniques",
+          "illustration": "module-url.svg",
+          "content": "<p>Read URLs right-to-left to find the root domain:</p><ul><li><code>https://www.amazon.com</code> ✅ — amazon.com is root</li><li><code>https://amazon.com.evil.com</code> ❌ — evil.com is root</li><li><code>https://amaz0n-secure.com</code> ❌ — typosquatting</li></ul><p>The root domain (before the first single slash) determines who controls the site.</p>"
+        },
+        {
+          "id": "web-s3",
+          "title": "Typosquatting and Homograph Attacks",
+          "illustration": "module-typosquat.svg",
+          "content": "<p><strong>Typosquatting:</strong> Common misspellings — gooogle.com, arnazon.com, micorsoft.com</p><p><strong>Homographs:</strong> Visually similar characters from different alphabets — Cyrillic 'а' looks like Latin 'a'</p><p><strong>Combo domains:</strong> brand-secure-login.com, verify-account.net</p>"
+        },
+        {
+          "id": "web-s4",
+          "title": "HTTPS and SSL Certificates",
+          "illustration": "module-https.svg",
+          "content": "<p><strong>Critical:</strong> HTTPS only encrypts data in transit. It does NOT prove a site is legitimate.</p><p>Phishing sites commonly use free SSL certificates. Always verify the domain name itself, not just the padlock icon.</p><p>Check for certificate warnings — never proceed past browser security alerts.</p>"
+        },
+        {
+          "id": "web-s5",
+          "title": "Login Page Fraud Indicators",
+          "illustration": "module-login.svg",
+          "content": "<p>Signs of a fraudulent login page:</p><ul><li>URL doesn't match the official domain</li><li>Missing or broken company branding</li><li>Asking for unusual information (SSN, full card number)</li><li>No option for MFA that the real site requires</li><li>Poor spelling and grammar</li></ul>"
+        },
+        {
+          "id": "web-s6",
+          "title": "Safe Browsing Practices",
+          "illustration": "module-safe-browse.svg",
+          "content": "<p><strong>Best practices:</strong></p><ol><li>Type URLs directly or use bookmarks</li><li>Never click login links from emails</li><li>Use password managers (they won't autofill on fake domains)</li><li>Enable browser safe browsing features</li><li>Verify SSL and domain before entering credentials</li></ol>"
+        }
+      ]
+    },
+    {
+      "id": "social",
+      "title": "Social Engineering Attacks",
+      "icon": "🎭",
+      "description": "Recognize manipulation and impersonation tactics",
+      "sections": [
+        {
+          "id": "social-s1",
+          "title": "What is Social Engineering?",
+          "illustration": "module-social.svg",
+          "content": "<p>Social engineering manipulates people into breaking security procedures. Unlike technical hacking, it exploits trust, authority, fear, and helpfulness — making it extremely effective.</p>"
+        },
+        {
+          "id": "social-s2",
+          "title": "Pretexting and Impersonation",
+          "illustration": "module-pretext.svg",
+          "content": "<p><strong>Pretexting:</strong> Creating a fabricated scenario — fake IT audit, vendor verification, police investigation.</p><p><strong>Impersonation:</strong> Posing as executives, IT staff, vendors, or government officials to gain access or information.</p><p>Always verify identity through a known, separate communication channel.</p>"
+        },
+        {
+          "id": "social-s3",
+          "title": "Baiting Attacks",
+          "illustration": "module-baiting.svg",
+          "content": "<p>Baiting offers something enticing to trigger action:</p><ul><li>USB drives labeled 'Salary Data' in parking lots</li><li>Free software downloads with hidden malware</li><li>Fake prize notifications</li><li>Malicious QR codes on posters</li></ul><p>If it seems too good to be true, it probably is.</p>"
+        },
+        {
+          "id": "social-s4",
+          "title": "Phone Scams (Vishing)",
+          "illustration": "module-vishing.svg",
+          "content": "<p>Voice phishing uses phone calls to impersonate:</p><ul><li>IRS/tax authorities demanding payment</li><li>Microsoft/Apple tech support</li><li>Bank fraud departments</li><li>Police or government agencies</li></ul><p>Hang up and call back using official numbers from the organization's website.</p>"
+        },
+        {
+          "id": "social-s5",
+          "title": "CEO Fraud and BEC",
+          "illustration": "module-ceo.svg",
+          "content": "<p>Business Email Compromise targets finance and HR:</p><ul><li>Urgent wire transfer requests from 'CEO'</li><li>W-2 tax form requests from 'executives'</li><li>Vendor payment detail changes</li><li>Gift card purchase requests</li></ul><p>Always verify financial requests via phone using known numbers.</p>"
+        },
+        {
+          "id": "social-s6",
+          "title": "Defense Against Social Engineering",
+          "illustration": "module-defense.svg",
+          "content": "<p><strong>Protect yourself:</strong></p><ol><li>Verify identities independently</li><li>Follow established procedures for financial requests</li><li>Never share credentials over phone or chat</li><li>Report suspicious interactions immediately</li><li>Participate in security awareness training</li></ol>"
+        }
+      ]
+    },
+    {
+      "id": "prevention",
+      "title": "Prevention Techniques",
+      "icon": "🔒",
+      "description": "Best practices for personal and organizational security",
+      "sections": [
+        {
+          "id": "prev-s1",
+          "title": "Multi-Factor Authentication (MFA)",
+          "illustration": "module-mfa.svg",
+          "content": "<p>MFA requires two or more verification factors: something you know (password), have (phone), or are (biometric).</p><p>Microsoft reports MFA blocks 99.9% of automated account compromise attacks. Enable MFA on all accounts that support it.</p>"
+        },
+        {
+          "id": "prev-s2",
+          "title": "Password Security",
+          "illustration": "module-password.svg",
+          "content": "<p><strong>Best practices:</strong></p><ul><li>Use unique passwords for every account</li><li>Minimum 12+ characters with mixed character types</li><li>Use a reputable password manager</li><li>Never share or reuse passwords</li><li>Change passwords immediately if compromised</li></ul>"
+        },
+        {
+          "id": "prev-s3",
+          "title": "Email and Web Filtering",
+          "illustration": "module-filter.svg",
+          "content": "<p>Organizational defenses include:</p><ul><li>Spam and phishing email filters</li><li>DMARC, SPF, and DKIM authentication</li><li>Web content filtering and DNS blocking</li><li>Browser isolation for risky links</li><li>Regular phishing simulation campaigns</li></ul>"
+        },
+        {
+          "id": "prev-s4",
+          "title": "Software Updates and Patching",
+          "illustration": "module-patch.svg",
+          "content": "<p>Unpatched software is a primary attack vector. Enable automatic updates for:</p><ul><li>Operating system</li><li>Web browsers</li><li>Email clients</li><li>Antivirus and security tools</li><li>All business applications</li></ul>"
+        },
+        {
+          "id": "prev-s5",
+          "title": "Incident Response",
+          "illustration": "module-incident.svg",
+          "content": "<p><strong>If you suspect a phishing attack:</strong></p><ol><li>Contain — disconnect affected systems if needed</li><li>Report — notify IT/security immediately</li><li>Change passwords on affected accounts</li><li>Enable/review MFA settings</li><li>Document what happened for investigation</li></ol>"
+        },
+        {
+          "id": "prev-s6",
+          "title": "Building a Security Culture",
+          "illustration": "module-culture.svg",
+          "content": "<p>Technology alone cannot stop phishing. Organizations need:</p><ul><li>Regular security awareness training</li><li>Clear reporting procedures without blame</li><li>Phishing simulation exercises</li><li>Leadership commitment to security</li><li>Continuous learning and improvement</li></ul><p class='text-neon'><strong>Congratulations on completing all modules!</strong></p>"
+        }
+      ]
+    }
+  ]
+}

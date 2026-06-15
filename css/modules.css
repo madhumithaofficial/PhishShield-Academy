@@ -1,0 +1,120 @@
+/**
+ * PhishShield Academy - Module Viewer Styles
+ */
+
+.module-sidebar {
+  padding: 0.75rem;
+  position: sticky;
+  top: 90px;
+  max-height: calc(100vh - 110px);
+  overflow-y: auto;
+}
+
+.module-list-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  width: 100%;
+  padding: 0.75rem;
+  margin-bottom: 0.5rem;
+  background: transparent;
+  border: 1px solid var(--border-glass);
+  border-radius: var(--radius);
+  color: var(--text-primary);
+  text-align: left;
+  cursor: pointer;
+  transition: all var(--transition);
+}
+
+.module-list-btn:hover,
+.module-list-btn.active {
+  border-color: var(--neon-green);
+  background: rgba(0, 255, 136, 0.08);
+}
+
+.module-list-btn.completed {
+  border-color: rgba(0, 255, 136, 0.4);
+}
+
+.module-list-btn .mod-icon {
+  font-size: 1.5rem;
+}
+
+.module-list-btn .mod-info {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 0;
+}
+
+.module-list-btn .mod-title {
+  font-size: 0.7rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+}
+
+.module-list-btn .mod-name {
+  font-size: 0.85rem;
+  font-weight: 600;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.module-list-btn .mod-pct {
+  font-size: 0.75rem;
+  color: var(--neon-green);
+}
+
+.module-header {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+  margin-bottom: 1.5rem;
+}
+
+.module-hero-icon {
+  font-size: 3rem;
+}
+
+.module-breadcrumb {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin-bottom: 0.25rem;
+}
+
+.module-illustration img {
+  width: 100%;
+  border-radius: var(--radius);
+  border: 1px solid var(--border-glass);
+}
+
+.module-text ul, .module-text ol {
+  padding-left: 1.25rem;
+  margin: 0.75rem 0;
+}
+
+.module-text code {
+  color: var(--neon-green);
+  background: rgba(0, 255, 136, 0.1);
+  padding: 0.1rem 0.35rem;
+  border-radius: 4px;
+}
+
+@media (max-width: 991px) {
+  .module-sidebar {
+    position: static;
+    max-height: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+  .module-list-btn {
+    width: calc(50% - 0.25rem);
+    margin-bottom: 0;
+  }
+}
+
+@media (max-width: 576px) {
+  .module-list-btn { width: 100%; }
+}

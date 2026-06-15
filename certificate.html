@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="PhishShield Academy - Download your cybersecurity certificate">
+  <title>Certificate | PhishShield Academy</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="icon" href="assets/icons/shield.svg" type="image/svg+xml">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-custom fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html"><span class="brand-icon">🛡️</span> PhishShield Academy</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto align-items-center gap-1">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="modules.html">Modules</a></li>
+          <li class="nav-item"><a class="nav-link" href="simulations.html">Simulations</a></li>
+          <li class="nav-item"><a class="nav-link" href="quiz.html">Quiz</a></li>
+          <li class="nav-item"><a class="nav-link" href="dashboard.html">Dashboard</a></li>
+          <li class="nav-item"><a class="nav-link" href="analytics.html">Analytics</a></li>
+          <li class="nav-item"><a class="nav-link active" href="certificate.html">Certificate</a></li>
+          <li class="nav-item ms-2"><span class="xp-badge">Lv.1 | 0 XP</span></li>
+          <li class="nav-item ms-2"><button class="theme-toggle" aria-label="Toggle theme">☀️</button></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <div class="main-content" style="padding-top: 100px;">
+    <div class="container">
+      <div class="page-header animate-slide-down">
+        <h1>📜 Certificate of Completion</h1>
+        <p class="section-subtitle">Earn and download your cybersecurity awareness certificate</p>
+      </div>
+
+      <!-- Eligibility Status -->
+      <div id="cert-eligibility" class="mb-4"></div>
+
+      <!-- Name Input -->
+      <div class="glass-card mb-4 animate-on-scroll" style="max-width: 500px; margin: 0 auto;">
+        <label for="cert-name-input" class="form-label text-neon">Certificate Name</label>
+        <input type="text" class="form-control-custom" id="cert-name-input" 
+               placeholder="Enter your full name"
+               data-bs-toggle="tooltip" title="This name will appear on your certificate">
+      </div>
+
+      <!-- Action Buttons -->
+      <div class="text-center mb-4 d-flex gap-3 justify-content-center flex-wrap">
+        <button class="btn-neon" id="generate-cert-btn" disabled>Preview Certificate</button>
+        <button class="btn-outline-neon" id="download-cert-btn" disabled>Download PDF</button>
+      </div>
+
+      <!-- Certificate Preview -->
+      <div class="certificate-preview animate-on-scroll" id="certificate-preview">
+        <img src="assets/icons/shield.svg" alt="PhishShield Academy Logo" class="cert-logo" width="80" height="80">
+        <div class="cert-title">PhishShield Academy</div>
+        <div class="cert-subtitle">Certificate of Cybersecurity Awareness</div>
+        <p style="color: #64748b; margin: 1rem 0;">This is to certify that</p>
+        <div class="cert-name" id="cert-name">Security Trainee</div>
+        <p class="cert-details">has successfully completed the PhishShield Academy cybersecurity awareness training program, demonstrating proficiency in:</p>
+        <div class="d-flex justify-content-center gap-4 flex-wrap my-3" style="color: #475569; font-size: 0.9rem;">
+          <span>✓ Phishing Detection</span>
+          <span>✓ Email Security</span>
+          <span>✓ Website Verification</span>
+          <span>✓ Social Engineering Defense</span>
+        </div>
+        <p class="cert-details">Quiz Score: <strong id="cert-score">0%</strong></p>
+        <p class="cert-details">Date of Completion: <strong id="cert-date">—</strong></p>
+        <p class="cert-details" style="font-size: 0.8rem; margin-top: 2rem;">
+          Certificate ID: <span id="cert-id">PSA-000000</span>
+        </p>
+        <div style="margin-top: 2rem; display: flex; justify-content: space-between; padding: 0 2rem; color: #94a3b8; font-size: 0.85rem;">
+          <div>
+            <div style="border-top: 1px solid #cbd5e1; padding-top: 0.5rem; margin-top: 2rem;">Program Director</div>
+          </div>
+          <div>
+            <div style="border-top: 1px solid #cbd5e1; padding-top: 0.5rem; margin-top: 2rem;">PhishShield Academy</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <p>&copy; 2026 PhishShield Academy. Built for cybersecurity education.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+  <script src="js/data-loader.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/certificate.js"></script>
+</body>
+</html>

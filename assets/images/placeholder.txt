@@ -1,0 +1,9 @@
+PhishShield Academy - Image Assets
+===================================
+
+This folder is reserved for optional image assets such as:
+- logo.png
+- hero-banner.png
+- module illustrations
+
+The platform currently uses emoji icons and CSS graphics for a lightweight, dependency-free experience.

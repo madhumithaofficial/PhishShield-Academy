@@ -1,0 +1,379 @@
+{
+  "pairs": [
+    {
+      "id": 1,
+      "brand": "Amazon",
+      "legitimate": {
+        "url": "https://www.amazon.com/ap/signin",
+        "https": true,
+        "notes": "Official Amazon sign-in page on the amazon.com domain with valid HTTPS certificate."
+      },
+      "fake": {
+        "url": "https://www.amaz0n-secure-login.com/signin",
+        "https": true,
+        "notes": "Uses zero (0) instead of letter O and adds '-secure-login' subdomain trick. HTTPS does not mean safe."
+      },
+      "redFlags": [
+        "Zero (0) substituted for letter O in 'amaz0n'",
+        "Domain is amaz0n-secure-login.com, not amazon.com",
+        "Extra words 'secure-login' added for false credibility"
+      ],
+      "issues": {
+        "domainSpoofing": true,
+        "httpsIssue": false,
+        "loginFraud": true
+      },
+      "explanation": "This phishing site uses typosquatting with a zero instead of the letter O, combined with extra words to appear legitimate. Even though it uses HTTPS, the root domain is not amazon.com. Always verify the domain before entering credentials."
+    },
+    {
+      "id": 2,
+      "brand": "PayPal",
+      "legitimate": {
+        "url": "https://www.paypal.com/signin",
+        "https": true,
+        "notes": "Official PayPal login on paypal.com with proper SSL/TLS encryption."
+      },
+      "fake": {
+        "url": "https://www.paypaI.com/signin",
+        "https": true,
+        "notes": "Homograph attack using capital I (I) instead of lowercase L (l) in 'paypaI'."
+      },
+      "redFlags": [
+        "Capital I used instead of lowercase l in 'paypaI'",
+        "Visually identical to paypal.com when rendered in certain fonts",
+        "Homograph attack exploiting Unicode look-alike characters"
+      ],
+      "issues": {
+        "domainSpoofing": true,
+        "httpsIssue": false,
+        "loginFraud": true
+      },
+      "explanation": "Homograph attacks replace characters with visually similar ones. 'paypaI.com' looks like 'paypal.com' but uses a capital I. Always type URLs manually or use bookmarks for financial sites."
+    },
+    {
+      "id": 3,
+      "brand": "Microsoft",
+      "legitimate": {
+        "url": "https://login.microsoftonline.com",
+        "https": true,
+        "notes": "Official Microsoft Azure AD / Office 365 authentication endpoint."
+      },
+      "fake": {
+        "url": "https://microsoft-verify-account.net/login",
+        "https": true,
+        "notes": "Uses 'microsoft' as a subdomain prefix on a completely different .net domain."
+      },
+      "redFlags": [
+        "Root domain is microsoft-verify-account.net, not microsoft.com",
+        "Added words 'verify-account' to appear official",
+        ".net TLD instead of Microsoft's typical .com domains"
+      ],
+      "issues": {
+        "domainSpoofing": true,
+        "httpsIssue": false,
+        "loginFraud": true
+      },
+      "explanation": "Attackers register domains containing brand names like 'microsoft-verify-account.net'. The word 'microsoft' appears in the subdomain or domain name but the actual root domain belongs to the attacker."
+    },
+    {
+      "id": 4,
+      "brand": "Google",
+      "legitimate": {
+        "url": "https://accounts.google.com/signin",
+        "https": true,
+        "notes": "Official Google account sign-in on accounts.google.com."
+      },
+      "fake": {
+        "url": "https://accounts.google.com.secure-auth.io/login",
+        "https": true,
+        "notes": "Tricks users by placing 'accounts.google.com' as a subdomain of secure-auth.io."
+      },
+      "redFlags": [
+        "Root domain is secure-auth.io, not google.com",
+        "google.com appears only as a subdomain prefix",
+        "Always read the domain right before the TLD (.io)"
+      ],
+      "issues": {
+        "domainSpoofing": true,
+        "httpsIssue": false,
+        "loginFraud": true
+      },
+      "explanation": "Subdomain deception places a trusted name like 'accounts.google.com' before the attacker's domain 'secure-auth.io'. The real domain is everything after the last two parts: secure-auth.io."
+    },
+    {
+      "id": 5,
+      "brand": "Chase Bank",
+      "legitimate": {
+        "url": "https://www.chase.com/login",
+        "https": true,
+        "notes": "Official Chase online banking login on chase.com."
+      },
+      "fake": {
+        "url": "http://chase-banking-secure.com/login",
+        "https": false,
+        "notes": "Uses HTTP (no encryption) on a hyphenated fake domain mimicking Chase."
+      },
+      "redFlags": [
+        "Uses HTTP instead of HTTPS — no encryption",
+        "Domain is chase-banking-secure.com, not chase.com",
+        "Hyphenated domain with added words 'banking-secure'"
+      ],
+      "issues": {
+        "domainSpoofing": true,
+        "httpsIssue": true,
+        "loginFraud": true
+      },
+      "explanation": "This fake banking site combines domain spoofing with missing HTTPS encryption. Legitimate banks always use HTTPS. The hyphenated domain and added security words are designed to appear trustworthy."
+    },
+    {
+      "id": 6,
+      "brand": "Apple",
+      "legitimate": {
+        "url": "https://appleid.apple.com",
+        "https": true,
+        "notes": "Official Apple ID management portal on apple.com infrastructure."
+      },
+      "fake": {
+        "url": "https://apple-id-verify.com/account",
+        "https": true,
+        "notes": "Hyphenated domain apple-id-verify.com impersonating Apple ID services."
+      },
+      "redFlags": [
+        "Domain is apple-id-verify.com, not apple.com",
+        "Hyphens and extra words 'id-verify' mimic official naming",
+        "Not hosted on apple.com or icloud.com"
+      ],
+      "issues": {
+        "domainSpoofing": true,
+        "httpsIssue": false,
+        "loginFraud": true
+      },
+      "explanation": "Apple ID phishing sites commonly use hyphenated domains like apple-id-verify.com. Apple's official services are only on apple.com, icloud.com, and me.com domains."
+    },
+    {
+      "id": 7,
+      "brand": "Netflix",
+      "legitimate": {
+        "url": "https://www.netflix.com/login",
+        "https": true,
+        "notes": "Official Netflix login page on netflix.com."
+      },
+      "fake": {
+        "url": "https://www.netfl1x-billing.com/update",
+        "https": true,
+        "notes": "Uses '1' instead of 'l' in 'netfl1x' with fake billing subdomain."
+      },
+      "redFlags": [
+        "Number 1 substituted for letter l in 'netfl1x'",
+        "Domain is netfl1x-billing.com, not netflix.com",
+        "Fake billing update page to harvest payment info"
+      ],
+      "issues": {
+        "domainSpoofing": true,
+        "httpsIssue": false,
+        "loginFraud": true
+      },
+      "explanation": "Character substitution (1 for l) is a common typosquatting technique. Combined with a 'billing' theme, this site tricks users into entering credit card details on a fake payment update form."
+    },
+    {
+      "id": 8,
+      "brand": "LinkedIn",
+      "legitimate": {
+        "url": "https://www.linkedin.com/login",
+        "https": true,
+        "notes": "Official LinkedIn sign-in on linkedin.com."
+      },
+      "fake": {
+        "url": "https://www.linkedln-auth.com/signin",
+        "https": true,
+        "notes": "Misspells LinkedIn as 'linkedln' (ln instead of in) — subtle typosquatting."
+      },
+      "redFlags": [
+        "'linkedln' misspelling — 'ln' instead of 'in'",
+        "Domain is linkedln-auth.com, not linkedin.com",
+        "Added '-auth' to appear as an authentication portal"
+      ],
+      "issues": {
+        "domainSpoofing": true,
+        "httpsIssue": false,
+        "loginFraud": true
+      },
+      "explanation": "Subtle misspellings like 'linkedln' instead of 'linkedin' are easy to miss at a glance. Professional networking credentials are valuable on the dark web, making LinkedIn a frequent phishing target."
+    },
+    {
+      "id": 9,
+      "brand": "Facebook",
+      "legitimate": {
+        "url": "https://www.facebook.com/login",
+        "https": true,
+        "notes": "Official Facebook login on facebook.com."
+      },
+      "fake": {
+        "url": "https://facebook-security-check.com/login",
+        "https": true,
+        "notes": "Uses 'facebook' as prefix on security-check.com domain."
+      },
+      "redFlags": [
+        "Root domain is security-check.com, not facebook.com",
+        "Uses 'security-check' theme to create urgency",
+        "facebook is only part of the attacker's domain name"
+      ],
+      "issues": {
+        "domainSpoofing": true,
+        "httpsIssue": false,
+        "loginFraud": true
+      },
+      "explanation": "Security-themed phishing pages exploit user fear of account compromise. The domain facebook-security-check.com is entirely controlled by the attacker, not Meta/Facebook."
+    },
+    {
+      "id": 10,
+      "brand": "DHL",
+      "legitimate": {
+        "url": "https://www.dhl.com/en/express/tracking",
+        "https": true,
+        "notes": "Official DHL package tracking on dhl.com."
+      },
+      "fake": {
+        "url": "https://dhl-track-package.net/delivery",
+        "https": true,
+        "notes": "Fake tracking page on dhl-track-package.net requesting payment for customs fees."
+      },
+      "redFlags": [
+        "Domain is dhl-track-package.net, not dhl.com",
+        ".net TLD with delivery-themed words",
+        "Requests payment for fake customs or delivery fees"
+      ],
+      "issues": {
+        "domainSpoofing": true,
+        "httpsIssue": false,
+        "loginFraud": true
+      },
+      "explanation": "Shipping company phishing exploits package delivery anxiety. Fake DHL sites ask for small payments or personal information to 'release' packages that may not even exist."
+    },
+    {
+      "id": 11,
+      "brand": "IRS",
+      "legitimate": {
+        "url": "https://www.irs.gov",
+        "https": true,
+        "notes": "Official Internal Revenue Service website on irs.gov — a legitimate .gov domain."
+      },
+      "fake": {
+        "url": "https://www.irs-refund-portal.com",
+        "https": true,
+        "notes": "Fake IRS refund portal on a .com domain — government sites use .gov."
+      },
+      "redFlags": [
+        "Uses .com instead of .gov TLD",
+        "Domain is irs-refund-portal.com, not irs.gov",
+        "Promises tax refunds requiring personal/financial information"
+      ],
+      "issues": {
+        "domainSpoofing": true,
+        "httpsIssue": false,
+        "loginFraud": true
+      },
+      "explanation": "U.S. government websites always use .gov domains. Any IRS-related site on .com, .org, or .net is fraudulent. The IRS does not initiate contact via email about refunds."
+    },
+    {
+      "id": 12,
+      "brand": "Wells Fargo",
+      "legitimate": {
+        "url": "https://www.wellsfargo.com",
+        "https": true,
+        "notes": "Official Wells Fargo banking portal on wellsfargo.com."
+      },
+      "fake": {
+        "url": "https://wellsfargo-secure-login.online/banking",
+        "https": true,
+        "notes": "Uses .online TLD with hyphenated wellsfargo prefix on attacker-controlled domain."
+      },
+      "redFlags": [
+        "Uses .online TLD — not used by Wells Fargo",
+        "Domain is wellsfargo-secure-login.online",
+        "Added 'secure-login' words for false trust"
+      ],
+      "issues": {
+        "domainSpoofing": true,
+        "httpsIssue": false,
+        "loginFraud": true
+      },
+      "explanation": "Attackers increasingly use alternative TLDs like .online, .site, and .xyz for phishing. Wells Fargo only uses wellsfargo.com for online banking."
+    },
+    {
+      "id": 13,
+      "brand": "Coinbase",
+      "legitimate": {
+        "url": "https://www.coinbase.com/signin",
+        "https": true,
+        "notes": "Official Coinbase cryptocurrency exchange login on coinbase.com."
+      },
+      "fake": {
+        "url": "https://coinbase-wallet-secure.io/auth",
+        "https": true,
+        "notes": "Fake crypto wallet page requesting seed phrases on coinbase-wallet-secure.io."
+      },
+      "redFlags": [
+        "Domain is coinbase-wallet-secure.io, not coinbase.com",
+        "Requests 12-word recovery seed phrase",
+        ".io TLD commonly used for crypto phishing"
+      ],
+      "issues": {
+        "domainSpoofing": true,
+        "httpsIssue": false,
+        "loginFraud": true
+      },
+      "explanation": "Cryptocurrency phishing is especially dangerous because transactions are irreversible. Fake sites request seed phrases, giving attackers permanent access to wallets. Coinbase never asks for seed phrases online."
+    },
+    {
+      "id": 14,
+      "brand": "Office 365",
+      "legitimate": {
+        "url": "https://portal.office.com",
+        "https": true,
+        "notes": "Official Microsoft 365 portal on office.com."
+      },
+      "fake": {
+        "url": "https://office365-login.microsoftonline-secure.com",
+        "https": true,
+        "notes": "Combines 'office365-login' and 'microsoftonline' in a fake domain."
+      },
+      "redFlags": [
+        "Root domain is microsoftonline-secure.com, not microsoft.com",
+        "Combines multiple Microsoft product names for credibility",
+        "Targets corporate credentials for business email compromise"
+      ],
+      "issues": {
+        "domainSpoofing": true,
+        "httpsIssue": false,
+        "loginFraud": true
+      },
+      "explanation": "Corporate credential phishing targets Office 365 logins because compromised accounts enable further attacks within organizations. The real Microsoft login is at login.microsoftonline.com or portal.office.com."
+    },
+    {
+      "id": 15,
+      "brand": "eBay",
+      "legitimate": {
+        "url": "https://www.ebay.com/signin",
+        "https": true,
+        "notes": "Official eBay sign-in page on ebay.com."
+      },
+      "fake": {
+        "url": "http://www.ebay-secure-payment.com/signin",
+        "https": false,
+        "notes": "HTTP-only fake eBay payment page on ebay-secure-payment.com."
+      },
+      "redFlags": [
+        "Uses HTTP — no SSL encryption",
+        "Domain is ebay-secure-payment.com, not ebay.com",
+        "Payment-themed domain to harvest financial details"
+      ],
+      "issues": {
+        "domainSpoofing": true,
+        "httpsIssue": true,
+        "loginFraud": true
+      },
+      "explanation": "This fake site lacks HTTPS encryption and uses a payment-themed domain. eBay always uses HTTPS on ebay.com. Entering credentials on HTTP sites exposes your data to network interception."
+    }
+  ]
+}

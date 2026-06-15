@@ -1,0 +1,377 @@
+{
+  "quizTitle": "PhishShield Cybersecurity Awareness Quiz",
+  "timeLimit": 1800,
+  "passingScore": 70,
+  "questions": [
+    {
+      "id": 1,
+      "category": "Phishing Basics",
+      "question": "What is phishing?",
+      "options": ["Gaming", "Cyber Attack", "Programming", "Networking"],
+      "correct": 1,
+      "explanation": "Phishing is a cyber attack where attackers impersonate trusted entities to steal sensitive information."
+    },
+    {
+      "id": 2,
+      "category": "Web Security",
+      "question": "Which URL is suspicious?",
+      "options": [
+        "https://amazon.com",
+        "https://paypaI-security-login.com",
+        "https://google.com",
+        "https://microsoft.com"
+      ],
+      "correct": 1,
+      "explanation": "The URL uses a capital 'I' instead of lowercase 'l' in 'paypaI' — a classic homograph attack."
+    },
+    {
+      "id": 3,
+      "category": "Web Security",
+      "question": "What should you verify before clicking a link?",
+      "options": ["Color", "Font", "URL Destination", "Screen Size"],
+      "correct": 2,
+      "explanation": "Always hover over links to verify the actual URL destination before clicking."
+    },
+    {
+      "id": 4,
+      "category": "Phishing Basics",
+      "question": "What is spear phishing?",
+      "options": [
+        "Mass email to thousands of users",
+        "Targeted attack on a specific individual",
+        "A type of firewall",
+        "A password manager"
+      ],
+      "correct": 1,
+      "explanation": "Spear phishing targets specific individuals with personalized messages based on research."
+    },
+    {
+      "id": 5,
+      "category": "Email Security",
+      "question": "Which email element is MOST suspicious?",
+      "options": [
+        "Professional company logo",
+        "Urgent demand for immediate action",
+        "Contact phone number",
+        "Unsubscribe link"
+      ],
+      "correct": 1,
+      "explanation": "Urgency and pressure tactics are common phishing indicators designed to bypass rational thinking."
+    },
+    {
+      "id": 6,
+      "category": "Web Security",
+      "question": "What is typosquatting?",
+      "options": [
+        "Correcting spelling errors",
+        "Registering misspelled domain names",
+        "A typing speed test",
+        "Email encryption"
+      ],
+      "correct": 1,
+      "explanation": "Typosquatting registers domains with common misspellings like 'gooogle.com' to catch mistyped URLs."
+    },
+    {
+      "id": 7,
+      "category": "Web Security",
+      "question": "What does HTTPS indicate?",
+      "options": [
+        "The website is always safe",
+        "The connection is encrypted",
+        "The site is government-approved",
+        "No malware exists"
+      ],
+      "correct": 1,
+      "explanation": "HTTPS encrypts data in transit but does NOT guarantee the site is legitimate — phishing sites can use HTTPS too."
+    },
+    {
+      "id": 8,
+      "category": "Social Engineering",
+      "question": "What is social engineering?",
+      "options": [
+        "Building social media apps",
+        "Manipulating people to reveal confidential info",
+        "Network engineering",
+        "Software development"
+      ],
+      "correct": 1,
+      "explanation": "Social engineering exploits human psychology rather than technical vulnerabilities."
+    },
+    {
+      "id": 9,
+      "category": "Email Security",
+      "question": "Which is the BEST response to a suspicious email?",
+      "options": [
+        "Click the link to investigate",
+        "Reply asking if it's legitimate",
+        "Report it and delete without clicking",
+        "Forward to all colleagues"
+      ],
+      "correct": 2,
+      "explanation": "Report suspicious emails to your IT/security team and delete without interacting with any links or attachments."
+    },
+    {
+      "id": 10,
+      "category": "Web Security",
+      "question": "What is a homograph attack?",
+      "options": [
+        "Using similar-looking characters from different alphabets",
+        "A graph-based attack",
+        "Homework phishing",
+        "A biometric attack"
+      ],
+      "correct": 0,
+      "explanation": "Homograph attacks use visually similar characters (e.g., Cyrillic 'а' vs Latin 'a') in domain names."
+    },
+    {
+      "id": 11,
+      "category": "Social Engineering",
+      "question": "What is whaling?",
+      "options": [
+        "Phishing targeting high-level executives",
+        "A marine conservation scam",
+        "Large file transfer",
+        "Cloud storage attack"
+      ],
+      "correct": 0,
+      "explanation": "Whaling (CEO fraud) specifically targets C-suite executives and senior management."
+    },
+    {
+      "id": 12,
+      "category": "Prevention",
+      "question": "Which password practice is MOST secure?",
+      "options": [
+        "Using your birthday",
+        "Same password for all accounts",
+        "Unique complex passwords with a password manager",
+        "Writing passwords on sticky notes"
+      ],
+      "correct": 2,
+      "explanation": "Use unique, complex passwords for each account and store them in a reputable password manager."
+    },
+    {
+      "id": 13,
+      "category": "Prevention",
+      "question": "What is MFA?",
+      "options": [
+        "Multiple File Access",
+        "Multi-Factor Authentication",
+        "Main Frame Architecture",
+        "Mobile Firewall Application"
+      ],
+      "correct": 1,
+      "explanation": "MFA requires two or more verification factors, blocking 99.9% of automated account compromise attacks."
+    },
+    {
+      "id": 14,
+      "category": "Social Engineering",
+      "question": "A pop-up says your computer is infected. You should:",
+      "options": [
+        "Call the number shown",
+        "Click 'Remove Virus' immediately",
+        "Close the browser and run a legitimate antivirus scan",
+        "Enter your credit card to fix it"
+      ],
+      "correct": 2,
+      "explanation": "Tech support scams use fake virus warnings. Close the browser and scan with your actual security software."
+    },
+    {
+      "id": 15,
+      "category": "Social Engineering",
+      "question": "What is vishing?",
+      "options": [
+        "Video phishing",
+        "Voice phishing via phone calls",
+        "Virtual phishing",
+        "Visual hacking"
+      ],
+      "correct": 1,
+      "explanation": "Vishing uses phone calls to impersonate banks, tech support, or government agencies."
+    },
+    {
+      "id": 16,
+      "category": "Web Security",
+      "question": "Which domain is likely a phishing attempt?",
+      "options": [
+        "https://www.apple.com",
+        "https://apple-id-verify.net",
+        "https://support.apple.com",
+        "https://icloud.com"
+      ],
+      "correct": 1,
+      "explanation": "Legitimate Apple services use apple.com domains, not third-party domains like 'apple-id-verify.net'."
+    },
+    {
+      "id": 17,
+      "category": "Email Security",
+      "question": "What is smishing?",
+      "options": [
+        "SMS/text message phishing",
+        "Small phishing",
+        "Smart phishing",
+        "Social media phishing only"
+      ],
+      "correct": 0,
+      "explanation": "Smishing sends fraudulent text messages with malicious links or requests for personal information."
+    },
+    {
+      "id": 18,
+      "category": "Web Security",
+      "question": "Before entering credentials on a website, you should check:",
+      "options": [
+        "The website's color scheme",
+        "The URL bar for correct domain and HTTPS",
+        "How fast the page loads",
+        "The number of images"
+      ],
+      "correct": 1,
+      "explanation": "Always verify the URL matches the expected domain and look for the padlock indicating HTTPS."
+    },
+    {
+      "id": 19,
+      "category": "Social Engineering",
+      "question": "What is pretexting?",
+      "options": [
+        "Sending emails before an attack",
+        "Creating a fabricated scenario to obtain information",
+        "Text prediction",
+        "Pre-installing malware"
+      ],
+      "correct": 1,
+      "explanation": "Pretexting involves inventing a false scenario (e.g., IT audit) to trick victims into sharing data."
+    },
+    {
+      "id": 20,
+      "category": "Email Security",
+      "question": "An attachment named 'Invoice.pdf.exe' is:",
+      "options": [
+        "Safe — it's a PDF",
+        "Dangerous — .exe indicates an executable file",
+        "A compressed PDF",
+        "An image file"
+      ],
+      "correct": 1,
+      "explanation": "Windows hides known extensions by default. 'Invoice.pdf.exe' is an executable program, not a PDF."
+    },
+    {
+      "id": 21,
+      "category": "Prevention",
+      "question": "What percentage of breaches involve the human element?",
+      "options": ["20%", "45%", "82%", "99%"],
+      "correct": 2,
+      "explanation": "According to Verizon DBIR, 82% of breaches involve the human element — making awareness training critical."
+    },
+    {
+      "id": 22,
+      "category": "Web Security",
+      "question": "Which is a sign of a fake website?",
+      "options": [
+        "Minor spelling errors in content",
+        "Missing or invalid SSL certificate warnings",
+        "Poor design quality",
+        "All of the above"
+      ],
+      "correct": 3,
+      "explanation": "Fake websites often have spelling errors, SSL issues, and poor design — but sophisticated fakes may look perfect."
+    },
+    {
+      "id": 23,
+      "category": "Prevention",
+      "question": "What should you do if you clicked a phishing link?",
+      "options": [
+        "Ignore it",
+        "Change passwords immediately and report to IT",
+        "Share with friends as a warning",
+        "Click it again to see what happens"
+      ],
+      "correct": 1,
+      "explanation": "Immediately change compromised passwords, enable MFA, and report the incident to your security team."
+    },
+    {
+      "id": 24,
+      "category": "Social Engineering",
+      "question": "BEC stands for:",
+      "options": [
+        "Basic Email Communication",
+        "Business Email Compromise",
+        "Binary Encrypted Code",
+        "Browser Extension Check"
+      ],
+      "correct": 1,
+      "explanation": "BEC attacks impersonate executives to trick employees into transferring funds or sharing data."
+    },
+    {
+      "id": 25,
+      "category": "Email Security",
+      "question": "Which email sender address is suspicious?",
+      "options": [
+        "noreply@microsoft.com",
+        "security@micros0ft-support.com",
+        "help@google.com",
+        "billing@amazon.com"
+      ],
+      "correct": 1,
+      "explanation": "The domain 'micros0ft-support.com' uses a zero instead of 'o' — a typosquatting red flag."
+    },
+    {
+      "id": 26,
+      "category": "Phishing Basics",
+      "question": "What is the primary goal of most phishing attacks?",
+      "options": [
+        "Slow down networks",
+        "Steal credentials or financial information",
+        "Delete files",
+        "Improve SEO rankings"
+      ],
+      "correct": 1,
+      "explanation": "Phishing primarily aims to steal login credentials, financial data, or install malware."
+    },
+    {
+      "id": 27,
+      "category": "Phishing Basics",
+      "question": "Quishing is phishing via:",
+      "options": ["QR codes", "Quick messages", "Quantum computers", "Query strings"],
+      "correct": 0,
+      "explanation": "Quishing embeds malicious URLs in QR codes, bypassing traditional email link scanning."
+    },
+    {
+      "id": 28,
+      "category": "Prevention",
+      "question": "The BEST defense against phishing is:",
+      "options": [
+        "Antivirus software alone",
+        "Security awareness training combined with technical controls",
+        "Ignoring all emails",
+        "Using only mobile devices"
+      ],
+      "correct": 1,
+      "explanation": "A layered approach combining user education, email filtering, MFA, and endpoint protection is most effective."
+    },
+    {
+      "id": 29,
+      "category": "Email Security",
+      "question": "A shortened URL (bit.ly) in an unexpected email is:",
+      "options": [
+        "Always safe",
+        "Suspicious — it hides the real destination",
+        "A sign of professionalism",
+        "Required by law"
+      ],
+      "correct": 1,
+      "explanation": "URL shorteners hide the actual destination, making them popular tools for phishing campaigns."
+    },
+    {
+      "id": 30,
+      "category": "Prevention",
+      "question": "What is the FIRST step in incident response after a phishing attack?",
+      "options": [
+        "Post on social media",
+        "Contain the threat and assess damage",
+        "Delete all emails",
+        "Change your profile picture"
+      ],
+      "correct": 1,
+      "explanation": "Containment (disconnect affected systems, revoke sessions) and damage assessment are the critical first steps."
+    }
+  ]
+}

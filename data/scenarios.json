@@ -1,0 +1,284 @@
+{
+  "scenarios": [
+    {
+      "id": 1,
+      "category": "Phone Scam",
+      "title": "The IRS Agent Call",
+      "description": "You receive a phone call from someone claiming to be an IRS agent. They say you owe $4,200 in back taxes and a warrant has been issued for your arrest. They demand immediate payment via gift cards and threaten to send police to your home within the hour if you hang up.",
+      "options": [
+        {
+          "text": "Purchase gift cards and provide the card numbers over the phone",
+          "correct": false,
+          "feedback": "Never pay with gift cards — this is a definitive scam tactic. The IRS never demands immediate payment via gift cards or threatens arrest by phone."
+        },
+        {
+          "text": "Hang up and report the call to the Treasury Inspector General at tigta.gov",
+          "correct": true,
+          "feedback": "Correct! The IRS initiates contact by mail, not phone. Hang up immediately and report IRS impersonation scams to TIGTA."
+        },
+        {
+          "text": "Provide your Social Security Number to verify your identity",
+          "correct": false,
+          "feedback": "Never give personal information to unsolicited callers. Scammers use your SSN for identity theft."
+        },
+        {
+          "text": "Transfer money to the bank account they provide to avoid arrest",
+          "correct": false,
+          "feedback": "The IRS never demands immediate wire transfers or threatens arrest over the phone. This is a vishing (voice phishing) scam."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "category": "Phone Scam",
+      "title": "Tech Support Cold Call",
+      "description": "A caller says they are from Microsoft Technical Support and detected a virus on your computer. They ask you to download remote access software so they can 'fix the problem' and mention a $199 service fee that can be refunded later.",
+      "options": [
+        {
+          "text": "Download the remote access tool they recommend so they can help",
+          "correct": false,
+          "feedback": "Never grant remote access to unsolicited callers. This gives scammers full control of your computer, files, and passwords."
+        },
+        {
+          "text": "Hang up — Microsoft does not make unsolicited support calls",
+          "correct": true,
+          "feedback": "Correct! Microsoft and other tech companies never make unsolicited calls about computer viruses. This is a well-known tech support scam."
+        },
+        {
+          "text": "Give them your credit card for the $199 fee to get the refund",
+          "correct": false,
+          "feedback": "Paying any fee legitimizes the scam. The 'refund' will never come, and they may charge additional unauthorized amounts."
+        },
+        {
+          "text": "Ask them to call back when a tech-savvy family member is available",
+          "correct": false,
+          "feedback": "Engaging further gives scammers more opportunities to pressure you. Simply hang up — no legitimate company operates this way."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "category": "CEO Fraud",
+      "title": "The Late-Night Wire Transfer",
+      "description": "At 10:30 PM you receive an email from your CEO's email address asking you to urgently wire $85,000 to a new vendor for a confidential acquisition. The email says 'I'm in back-to-back meetings and can't take calls — handle this immediately and keep it between us.'",
+      "options": [
+        {
+          "text": "Process the wire transfer immediately since it is from the CEO",
+          "correct": false,
+          "feedback": "Never process financial requests based on email alone. This is a classic Business Email Compromise (BEC) / CEO fraud attack."
+        },
+        {
+          "text": "Call the CEO on their known office or mobile number to verify the request",
+          "correct": true,
+          "feedback": "Correct! Always verify urgent financial requests through a separate, trusted communication channel — never reply to the email itself."
+        },
+        {
+          "text": "Reply to the email asking for more details about the vendor",
+          "correct": false,
+          "feedback": "Replying to the fraudulent email goes directly to the attacker. They will provide convincing fake details to complete the scam."
+        },
+        {
+          "text": "Forward the email to a colleague to handle since it is urgent",
+          "correct": false,
+          "feedback": "Forwarding spreads the fraudulent request without verification. Always verify with the CEO directly before any financial action."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "category": "CEO Fraud",
+      "title": "The Gift Card Request",
+      "description": "You receive a text message appearing to come from your department director: 'I'm stuck in a meeting and need a favor. Can you buy 10 Amazon gift cards ($100 each) and send me the codes? I'll reimburse you tomorrow. Please don't mention this to anyone — it's for employee rewards.'",
+      "options": [
+        {
+          "text": "Buy the gift cards quickly since your director is waiting",
+          "correct": false,
+          "feedback": "Gift card requests from 'executives' via text or email are one of the most common BEC scam variants. The scammer sells the codes immediately."
+        },
+        {
+          "text": "Walk to your director's office or call their known number to verify",
+          "correct": true,
+          "feedback": "Correct! In-person or phone verification through known contact methods catches CEO/director impersonation scams every time."
+        },
+        {
+          "text": "Buy only 5 gift cards to limit your risk",
+          "correct": false,
+          "feedback": "Any amount lost to a gift card scam is unrecoverable. The request itself is the red flag — verify before any purchase."
+        },
+        {
+          "text": "Reply to the text asking which meeting they are in",
+          "correct": false,
+          "feedback": "Engaging with the scammer gives them information to craft more convincing responses. Verify through a separate channel instead."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "category": "Baiting",
+      "title": "The Free Software Download",
+      "description": "While searching for a PDF editor, you find a website offering a 'Premium PDF Pro' download for free. The site has many positive reviews and a download button. After installing, a popup says you have won a $500 gift card and asks you to enter your email and phone number to claim it.",
+      "options": [
+        {
+          "text": "Enter your email and phone number to claim the $500 gift card",
+          "correct": false,
+          "feedback": "Free prize popups after software installs are baiting attacks. Your information will be sold or used for further phishing."
+        },
+        {
+          "text": "Close the popup, uninstall the software, and run an antivirus scan",
+          "correct": true,
+          "feedback": "Correct! Free software from untrusted sources often bundles malware or adware. Uninstall it and scan your system immediately."
+        },
+        {
+          "text": "Download the software on your work computer since it is free",
+          "correct": false,
+          "feedback": "Never install unapproved software on work devices. Baiting attacks frequently target corporate networks through employee downloads."
+        },
+        {
+          "text": "Share the download link with coworkers since it is a great deal",
+          "correct": false,
+          "feedback": "Sharing malicious download links spreads the attack to others. Report suspicious software to your IT department instead."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "category": "Baiting",
+      "title": "The Parking Lot Prize",
+      "description": "You find a branded USB drive in your office parking lot labeled 'Executive Salary Review 2026 — CONFIDENTIAL'. You are curious about its contents and your computer automatically opens a file explorer window when you plug it in.",
+      "options": [
+        {
+          "text": "Open the files to see what confidential information is on the drive",
+          "correct": false,
+          "feedback": "USB drives found in public places are classic baiting attacks. Files may contain malware that auto-executes when opened."
+        },
+        {
+          "text": "Do not open any files — hand the USB drive to your IT security team",
+          "correct": true,
+          "feedback": "Correct! Found USB drives should never be plugged into any computer. IT can safely analyze them in an isolated environment."
+        },
+        {
+          "text": "Plug it into a coworker's computer to see if it works on theirs",
+          "correct": false,
+          "feedback": "Testing on another machine still risks infection. Any found USB drive is a potential security threat."
+        },
+        {
+          "text": "Format the drive and keep it for personal use",
+          "correct": false,
+          "feedback": "Formatting may not remove firmware-level malware on sophisticated USB attacks (e.g., Rubber Ducky devices). Report it to IT."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "category": "USB",
+      "title": "The Conference Giveaway Drive",
+      "description": "At a cybersecurity conference, a vendor booth gives you a free USB drive branded with their logo. They encourage you to 'plug it in to see their product demo.' The drive has an autorun file and a folder labeled 'Product Demo — Click Here.'",
+      "options": [
+        {
+          "text": "Plug it into your work laptop to view the product demo",
+          "correct": false,
+          "feedback": "Even vendor-branded USB drives can be compromised. Autorun files are a known malware delivery method. Never plug unknown USB devices into work systems."
+        },
+        {
+          "text": "Ask IT to scan the drive on an isolated machine before use",
+          "correct": true,
+          "feedback": "Correct! If you must examine the contents, IT can use a sandboxed environment. Better yet, ask the vendor for a digital download link instead."
+        },
+        {
+          "text": "Plug it into your personal home computer since it is not work-related",
+          "correct": false,
+          "feedback": "Personal computers can be compromised too, and if you later connect to work networks, the malware can spread."
+        },
+        {
+          "text": "Run the autorun file since the vendor seems legitimate",
+          "correct": false,
+          "feedback": "Autorun is disabled on secure systems for this exact reason. Legitimate vendors provide downloads via HTTPS, not autorun executables."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "category": "USB",
+      "title": "The 'Lost' USB in the Lobby",
+      "description": "A USB drive is found in your company lobby with a label reading 'Q4 Financial Results — Board Eyes Only.' Several colleagues are gathered around debating whether to plug it into the conference room computer to see the contents.",
+      "options": [
+        {
+          "text": "Plug it into the conference room PC since it might be important company data",
+          "correct": false,
+          "feedback": "This is a targeted baiting attack exploiting curiosity about sensitive information. The label is designed to entice employees."
+        },
+        {
+          "text": "Report the found USB to security/IT and do not plug it into any device",
+          "correct": true,
+          "feedback": "Correct! Found USB drives in corporate environments are a common attack vector. IT can analyze it safely without risking the network."
+        },
+        {
+          "text": "Take it home and check it on your personal computer",
+          "correct": false,
+          "feedback": "Checking on a personal device still risks malware infection and potential data theft from your home network."
+        },
+        {
+          "text": "Leave it in the lobby for the owner to find",
+          "correct": false,
+          "feedback": "Leaving it risks another employee plugging it in. Report it to IT/security so they can handle it properly."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "category": "Impersonation",
+      "title": "The Fake IT Support Visit",
+      "description": "A person wearing a convincing IT contractor badge arrives at your desk saying they are from your company's new IT vendor. They need to 'update your workstation security' and ask you to log out so they can enter admin credentials. Your IT department did not send any prior notice.",
+      "options": [
+        {
+          "text": "Log out and let them work since they have a contractor badge",
+          "correct": false,
+          "feedback": "Badges can be faked. Without prior notification from IT, never allow physical access to your workstation."
+        },
+        {
+          "text": "Call your IT helpdesk using the official number to verify the visit",
+          "correct": true,
+          "feedback": "Correct! Always verify unannounced IT visits through your official IT helpdesk. Legitimate vendors are scheduled and announced."
+        },
+        {
+          "text": "Watch them work but stay logged in so you can monitor",
+          "correct": false,
+          "feedback": "Staying logged in still gives them access to install keyloggers or access your files. Verify their identity first."
+        },
+        {
+          "text": "Give them your login password so they can work faster",
+          "correct": false,
+          "feedback": "Never share your password with anyone, including IT staff. Legitimate IT never needs your personal password."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "category": "Impersonation",
+      "title": "The Vendor Impersonation Email",
+      "description": "You receive an email from what appears to be your regular office supply vendor asking you to update their banking details for future payments. The email includes a new account number and routing number, and the sender address looks almost identical to the real vendor's domain.",
+      "options": [
+        {
+          "text": "Update the banking details in your payment system immediately",
+          "correct": false,
+          "feedback": "Vendor impersonation fraud targets accounts payable. Always verify banking changes through a known phone number, not the email."
+        },
+        {
+          "text": "Call the vendor using the phone number from your existing records to verify the change",
+          "correct": true,
+          "feedback": "Correct! Banking detail changes must be verified through a pre-existing trusted contact method — never through the email requesting the change."
+        },
+        {
+          "text": "Reply to the email confirming you received the new banking details",
+          "correct": false,
+          "feedback": "Replying confirms your email is active and may go to the attacker. Use your existing vendor contact information instead."
+        },
+        {
+          "text": "Forward the email to your manager and let them decide",
+          "correct": false,
+          "feedback": "While involving management is good, the key step is independent verification with the vendor through known contact details."
+        }
+      ]
+    }
+  ]
+}
